@@ -21,6 +21,31 @@ An index to purpose-specific, long-form prompt collections. Each collection has 
 
 These collections are intended to be used as complete prompts rather than short excerpts. Each prompt states its limitations and identifies inputs that must come from the user or a trusted system.
 
+## Get a local copy
+
+Install Git, open a terminal, and run the command for the collection you want:
+
+```powershell
+git clone https://github.com/RugerDiv/prompt-collections.git
+git clone https://github.com/RugerDiv/software-development-prompts.git
+git clone https://github.com/RugerDiv/academic-writing-prompts.git
+git clone https://github.com/RugerDiv/productivity-prompts.git
+git clone https://github.com/RugerDiv/product-marketing-prompts.git
+git clone https://github.com/RugerDiv/chess-coaching-prompts.git
+```
+
+Each command creates a folder with that repository's name. You do not need to clone every collection; clone only the one you plan to use. To update a collection later, open its folder in a terminal and run:
+
+```powershell
+git pull origin main
+```
+
+If Git is not installed, open a collection on GitHub, choose **Code > Download ZIP**, and unzip it.
+
+## Use a prompt
+
+These repositories contain Markdown prompt files, not installable programs. Open the relevant `.md` file in the cloned folder or on GitHub, copy the full contents, paste them into a new AI chat, and fill in the input fields at the end. Include the project, study, schedule, product, or board context requested by that prompt. Review the response and verify facts or actions before relying on it.
+
 ## License
 
 This index is MIT-licensed. Each collection includes its own license.

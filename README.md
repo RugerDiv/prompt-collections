@@ -1,12 +1,13 @@
 # Prompt Collections
 
-An index to purpose-specific, long-form prompt collections. Each collection has its own catalog, usage instructions, full prompts, safeguards, and license.
+An index to purpose-specific collections of full prompts and software agent profiles. Each collection has its own catalog, usage instructions, safeguards, and license.
 
 ## Collections
 
 | Collection | Focus |
 | --- | --- |
 | [Software Development Prompts](https://github.com/RugerDiv/software-development-prompts) | Planning, debugging, testing, user-flow simulation, change explanations, UI/UX, and codebase navigation. |
+| [Software Agent Prompts](https://github.com/RugerDiv/software-agents) | Long-form and compact VS Code agent profiles for planning, implementation, review, testing, and delivery. |
 | [Academic Writing Prompts](https://github.com/RugerDiv/academic-writing-prompts) | Full-length academic revision, Chapter 2 literature review, and Chapter 3 methodology workflows. |
 | [Productivity Prompts](https://github.com/RugerDiv/productivity-prompts) | Task-note editing and schema-preserving schedule proposals. |
 | [Product Marketing Prompts](https://github.com/RugerDiv/product-marketing-prompts) | A source master ad prompt and a detailed, evidence-based video storyboard prompt. |
@@ -28,6 +29,7 @@ Install Git, open a terminal, and run the command for the collection you want:
 ```powershell
 git clone https://github.com/RugerDiv/prompt-collections.git
 git clone https://github.com/RugerDiv/software-development-prompts.git
+git clone https://github.com/RugerDiv/software-agents.git
 git clone https://github.com/RugerDiv/academic-writing-prompts.git
 git clone https://github.com/RugerDiv/productivity-prompts.git
 git clone https://github.com/RugerDiv/product-marketing-prompts.git
@@ -44,7 +46,7 @@ If Git is not installed, open a collection on GitHub, choose **Code > Download Z
 
 ## Use a prompt
 
-These repositories contain Markdown prompt files, not installable programs. Open the relevant `.md` file in the cloned folder or on GitHub, copy the full contents, paste them into a new AI chat, and fill in the input fields at the end. Include the project, study, schedule, product, or board context requested by that prompt. Review the response and verify facts or actions before relying on it.
+Prompt-only collections contain Markdown templates: open the relevant `.md` file, copy its full contents into a new AI chat, and supply the requested context. The Software Agent Prompts repository contains `.agent.md` profiles; follow its README to install a selected profile in a VS Code workspace. Review each response and verify facts or actions before relying on it.
 
 ## License
 

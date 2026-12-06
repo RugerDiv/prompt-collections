@@ -1,6 +1,6 @@
 # Ruger's Prompt Library
 
-A curated set of standalone prompts for software work, academic writing, and product marketing. Each prompt lives in its own file so it can be copied, adapted, and shared independently.
+A curated set of standalone prompts for software work, academic writing, productivity, chess, and product marketing. Each prompt lives in its own file so it can be copied, adapted, and shared independently.
 
 ## Browse the prompts
 
@@ -12,12 +12,22 @@ A curated set of standalone prompts for software work, academic writing, and pro
 - [User-flow simulator](prompts/software/user-flow-simulator.md) checks realistic journeys with synthetic data and safe cleanup.
 - [Change explainer](prompts/software/change-explainer.md) prepares clear user, operator, or developer notes.
 - [UI/UX brief](prompts/software/ui-ux-brief.md) specifies accessible, responsive interface behavior.
+- [Graphify codebase navigator](prompts/software/graphify-navigator.md) explores a repository with Graphify when that tool is installed.
 
 ### Academic writing
 
 - [Academic line editor](prompts/academic/academic-line-editor.md) improves clarity while preserving meaning and uncertainty.
 - [Literature review writer](prompts/academic/literature-review-writer.md) organizes provided research and distinguishes synthesis from source findings.
 - [Research methodology drafter](prompts/academic/methodology-drafter.md) develops a methods chapter from verified study details.
+
+### Productivity
+
+- [Task note editor](prompts/productivity/task-note-editor.md) revises a note without inventing task details.
+- [Task schedule assistant](prompts/productivity/task-schedule-assistant.md) proposes schedule changes as structured JSON without claiming to persist them.
+
+### Chess
+
+- [Legal-move chess coach](prompts/games/legal-move-chess-coach.md) chooses only from a supplied legal-move list and returns structured commentary.
 
 ### Marketing
 
@@ -32,7 +42,7 @@ Academic prompts require real sources and explicitly prohibit invented citations
 
 ## About these files
 
-The public collection contains an original wording-preserving copy only where the source draft was suitable for release. Other source drafts remain in the author's workspace; their public versions are labeled and rewritten to remove private setup details, unsafe instructions, contradictory rules, or unverified examples. Third-party prompt and skill bundles were not republished.
+The public collection contains an original wording-preserving copy only where the source draft was suitable for release. Other source drafts remain in the author's workspace; their public versions are labeled and rewritten to remove private setup details, unsafe instructions, contradictory rules, or unverified examples. App-specific task and chess prompts were adapted without application code or credentials. Third-party prompt and skill bundles were not republished.
 
 ## License
 

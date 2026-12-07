@@ -2,6 +2,8 @@
 
 An index to purpose-specific collections of full prompts and software agent profiles. Each collection has its own catalog, usage instructions, safeguards, and license.
 
+![How to use a prompt: get the collection, open a full Markdown prompt, add the requested context, and verify the response](docs/images/how-to-use.svg)
+
 ## Collections
 
 | Collection | Focus |
@@ -43,6 +45,8 @@ git pull origin main
 ```
 
 If Git is not installed, open a collection on GitHub, choose **Code > Download ZIP**, and unzip it.
+
+On Windows, run clone and update commands in PowerShell or the VS Code integrated terminal. On Android with Termux, first run `pkg update` and `pkg install git`; then clone only the collection you want and use the matching `git pull origin main` command from its folder. To browse the downloaded files in VS Code, use **File > Open Folder**. These repositories contain prompt and agent text, not installable apps.
 
 ## Use a prompt
 

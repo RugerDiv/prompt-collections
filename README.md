@@ -13,7 +13,6 @@ An index to purpose-specific collections of full prompts and software agent prof
 | [Academic Writing Prompts](https://github.com/RugerDiv/academic-writing-prompts) | Full-length academic revision, Chapter 2 literature review, and Chapter 3 methodology workflows. |
 | [Productivity Prompts](https://github.com/RugerDiv/productivity-prompts) | Task-note editing and schema-preserving schedule proposals. |
 | [Product Marketing Prompts](https://github.com/RugerDiv/product-marketing-prompts) | A source master ad prompt and a detailed, evidence-based video storyboard prompt. |
-| [Chess Coaching Prompts](https://github.com/RugerDiv/chess-coaching-prompts) | Candidate-move explanations constrained to a supplied legal-move list. |
 
 ## How to use this index
 
@@ -35,7 +34,6 @@ git clone https://github.com/RugerDiv/software-agents.git
 git clone https://github.com/RugerDiv/academic-writing-prompts.git
 git clone https://github.com/RugerDiv/productivity-prompts.git
 git clone https://github.com/RugerDiv/product-marketing-prompts.git
-git clone https://github.com/RugerDiv/chess-coaching-prompts.git
 ```
 
 Each command creates a folder with that repository's name. You do not need to clone every collection; clone only the one you plan to use. To update a collection later, open its folder in a terminal and run:
